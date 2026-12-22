@@ -498,6 +498,59 @@
       "iconBg": "#171716"
     },
     {
+      "category": "Continuous Integration",
+      "name": "MacStadium",
+      "url": "https://macstadium.com/company/opensource",
+      "description": "Sponsored Mac mini for building and testing open source projects on macOS.",
+      "tags": [
+        "request"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "macstadium",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Continuous Integration",
+      "name": "Blacksmith",
+      "url": "https://www.blacksmith.sh/pricing",
+      "description": "Faster GitHub Actions runners, with a programme for actively maintained open source projects.",
+      "tags": [
+        "request"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "blacksmith",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Continuous Integration",
+      "name": "Namespace",
+      "url": "https://namespace.so/pricing",
+      "description": "CI runners and remote builds, with an open source programme.",
+      "tags": [
+        "request"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "namespace",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Continuous Integration",
+      "name": "RunsOn",
+      "url": "https://runs-on.com/pricing/",
+      "description": "Self-hosted GitHub Actions runners on AWS. Free licence for open source with a link back; AWS costs still apply.",
+      "tags": [
+        "request",
+        "limits"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "runson",
+      "iconBg": "#FFFFFF"
+    },
+    {
       "category": "Browser & Visual Testing",
       "name": "BrowserStack",
       "url": "https://www.browserstack.com/open-source",
@@ -808,6 +861,44 @@
       "iconBg": "#FFFFFF"
     },
     {
+      "category": "Code Quality & Security",
+      "name": "Greptile",
+      "url": "https://www.greptile.com/open-source",
+      "description": "AI code review, free for non-commercial projects with an OSI licence and at least 50 stars.",
+      "tags": [
+        "request",
+        "limits"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "greptile",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Code Quality & Security",
+      "name": "Qodo",
+      "url": "https://www.qodo.ai/solutions/open-source/",
+      "description": "AI code review on pull requests, free for open source projects.",
+      "tags": [],
+      "status": "active",
+      "note": "",
+      "icon": "qodo",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Code Quality & Security",
+      "name": "Sourcery",
+      "url": "https://www.sourcery.ai/pricing",
+      "description": "AI code review and security checks on public repositories, up to 10,000 lines a month.",
+      "tags": [
+        "limits"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "sourcery",
+      "iconBg": "#FFFFFF"
+    },
+    {
       "category": "Localization",
       "name": "Crowdin",
       "url": "https://crowdin.com/page/open-source-project-setup-request",
@@ -905,6 +996,19 @@
       "status": "active",
       "note": "",
       "icon": "tolgee",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Localization",
+      "name": "Lokalise",
+      "url": "https://lokalise.com/pricing",
+      "description": "Translation management, free for non-profit open source projects.",
+      "tags": [
+        "request"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "lokalise",
       "iconBg": "#FFFFFF"
     },
     {
@@ -1079,6 +1183,47 @@
       "note": "",
       "icon": "githubcopilot",
       "iconBg": "#000000"
+    },
+    {
+      "category": "IDEs & Tools",
+      "name": "Claude for Open Source",
+      "url": "https://claude.com/contact-sales/claude-for-oss",
+      "description": "6 months of Claude Ultra for maintainers and contributors who meet the usage bar.",
+      "tags": [
+        "request",
+        "strict"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "claudeforopensource",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "IDEs & Tools",
+      "name": "Codex for Open Source",
+      "url": "https://developers.openai.com/community/codex-for-oss",
+      "description": "API credits, 6 months of ChatGPT Pro with Codex, and Codex Security for maintainers.",
+      "tags": [
+        "request"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "codexforopensource",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "IDEs & Tools",
+      "name": "Ona",
+      "url": "https://ona.com/open-source",
+      "description": "Cloud development agents, with up to $200 in free credits a month for maintainers and contributors.",
+      "tags": [
+        "request",
+        "limits"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "ona",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Project Management",
@@ -1437,6 +1582,30 @@
       "status": "active",
       "note": "",
       "icon": "sdkman",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Utilities & Services",
+      "name": "SignPath Foundation",
+      "url": "https://signpath.org/",
+      "description": "Free code signing certificates for open source software.",
+      "tags": [
+        "request"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "signpathfoundation",
+      "iconBg": "#FFFFFF"
+    },
+    {
+      "category": "Utilities & Services",
+      "name": "Tailscale",
+      "url": "https://tailscale.com/opensource",
+      "description": "Private networking. Free Community on GitHub plan for OSI-licensed projects.",
+      "tags": [],
+      "status": "active",
+      "note": "",
+      "icon": "tailscale",
       "iconBg": "#FFFFFF"
     },
     {

@@ -96,6 +96,10 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
   - _Changed:_ Bamboo is now Data Center only, and Atlassian's open source licences mainly cover Cloud products. Check eligibility before relying on it.
 - [Buildkite](https://buildkite.com/platform/pipelines/public/) - CI/CD on your own agents, with public pipelines and free accounts for open source. - request needed
 - [Mergify](https://mergify.com/pricing) - Merge queue, CI insights and merge protections for GitHub, free for open source.
+- [MacStadium](https://macstadium.com/company/opensource) - Sponsored Mac mini for building and testing open source projects on macOS. - request needed
+- [Blacksmith](https://www.blacksmith.sh/pricing) - Faster GitHub Actions runners, with a programme for actively maintained open source projects. - request needed
+- [Namespace](https://namespace.so/pricing) - CI runners and remote builds, with an open source programme. - request needed
+- [RunsOn](https://runs-on.com/pricing/) - Self-hosted GitHub Actions runners on AWS. Free licence for open source with a link back; AWS costs still apply. - request needed - has limits
 
 ## Browser & Visual Testing
 
@@ -129,6 +133,9 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 - [Socket](https://socket.dev/) - Detects malicious and risky dependencies in pull requests, free for open source.
 - [Semgrep](https://semgrep.dev/) - Static analysis, dependency and secrets scanning. The engine is open source, and the platform is free for up to 10 contributors. - has limits
 - [GitGuardian](https://www.gitguardian.com/) - Detects leaked secrets in your repositories, free for public repositories.
+- [Greptile](https://www.greptile.com/open-source) - AI code review, free for non-commercial projects with an OSI licence and at least 50 stars. - request needed - has limits
+- [Qodo](https://www.qodo.ai/solutions/open-source/) - AI code review on pull requests, free for open source projects.
+- [Sourcery](https://www.sourcery.ai/pricing) - AI code review and security checks on public repositories, up to 10,000 lines a month. - has limits
 
 ## Localization
 
@@ -140,6 +147,7 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 - [Translation.io](https://translation.io/) - Localization for Rails and other frameworks. - request needed
 - [Weblate](https://hosted.weblate.org/hosting/) - Hosted continuous localization, free for libre projects. - request needed
 - [Tolgee](https://tolgee.io/) - Open source localization platform with in-context translation. The cloud version is free for open source.
+- [Lokalise](https://lokalise.com/pricing) - Translation management, free for non-profit open source projects. - request needed
 
 ## Profiling
 
@@ -162,6 +170,9 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 - [VSCodium](https://vscodium.com/) - Binary releases of VS Code without Microsoft branding or telemetry.
 - [1Password](https://github.com/1Password/for-open-source) - Password manager for teams, free for open source projects. - request needed
 - [GitHub Copilot](https://docs.github.com/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/getting-free-access-to-copilot-as-a-student-teacher-or-maintainer) - AI pair programmer. Copilot Pro is free for maintainers of popular open source projects. - **strict rules**
+- [Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) - 6 months of Claude Ultra for maintainers and contributors who meet the usage bar. - request needed - **strict rules**
+- [Codex for Open Source](https://developers.openai.com/community/codex-for-oss) - API credits, 6 months of ChatGPT Pro with Codex, and Codex Security for maintainers. - request needed
+- [Ona](https://ona.com/open-source) - Cloud development agents, with up to $200 in free credits a month for maintainers and contributors. - request needed - has limits
 
 ## Project Management
 
@@ -208,6 +219,8 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 - [Docker Sponsored Open Source](https://www.docker.com/community/open-source/application/) - Unlimited pulls and a badge on Docker Hub for qualifying projects. - request needed
 - [Mailtrap](https://mailtrap.io/) - Email testing sandbox with a free plan. - has limits
 - [SDKMAN!](https://sdkman.io/) - Manage parallel versions of JVM SDKs.
+- [SignPath Foundation](https://signpath.org/) - Free code signing certificates for open source software. - request needed
+- [Tailscale](https://tailscale.com/opensource) - Private networking. Free Community on GitHub plan for OSI-licensed projects.
 
 ## No longer free or discontinued
 
