@@ -888,6 +888,18 @@
     },
     {
       "category": "Email",
+      "name": "Loops",
+      "url": "https://loops.so/open-source",
+      "description": "Marketing, product and transactional email. Approved open source projects get unlimited sends and every feature free, up to 50,000 subscribed contacts.",
+      "tags": [
+        "request",
+        "limits"
+      ],
+      "status": "active",
+      "note": ""
+    },
+    {
+      "category": "Email",
       "name": "Helpmonks",
       "url": "https://helpmonks.com/opensource",
       "description": "Shared inbox and email management, free for open source projects.",

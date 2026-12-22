@@ -148,6 +148,7 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 
 ## Email
 
+- [Loops](https://loops.so/open-source) - Marketing, product and transactional email. Approved open source projects get unlimited sends and every feature free, up to 50,000 subscribed contacts. - request needed - has limits
 - [Helpmonks](https://helpmonks.com/opensource) - Shared inbox and email management, free for open source projects. - request needed
 - [EmailOctopus](https://emailoctopus.com/pricing) - Free for up to 2,500 subscribers and 10,000 emails a month. - has limits
 - [Brevo](https://www.brevo.com/pricing/) - Free plan with 300 emails a day. Formerly Sendinblue. - has limits
