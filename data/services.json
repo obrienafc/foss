@@ -141,7 +141,9 @@
         "request"
       ],
       "status": "changed",
-      "note": "The free dyno tier was removed in November 2022. Open source projects can apply for credits instead."
+      "note": "The free dyno tier was removed in November 2022. Open source projects can apply for credits instead.",
+      "icon": "heroku",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Public Cloud",
@@ -189,7 +191,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "awsopensourcecredits",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Public Cloud",
@@ -200,7 +204,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "osuopensourcelab",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Public Cloud",
@@ -309,7 +315,9 @@
         "request"
       ],
       "status": "changed",
-      "note": "Since 2021 the free open source grant must be requested with a form."
+      "note": "Since 2021 the free open source grant must be requested with a form.",
+      "icon": "azurepipelines",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Continuous Integration",
@@ -364,7 +372,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "deployhq",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Continuous Integration",
@@ -375,7 +385,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "knapsackpro",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Continuous Integration",
@@ -481,7 +493,9 @@
       "description": "Merge queue, CI insights and merge protections for GitHub, free for open source.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "mergify",
+      "iconBg": "#171716"
     },
     {
       "category": "Browser & Visual Testing",
@@ -492,7 +506,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "browserstack",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Browser & Visual Testing",
@@ -503,7 +519,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "testingbot",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Browser & Visual Testing",
@@ -514,7 +532,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "testmuailambdatest",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Browser & Visual Testing",
@@ -539,7 +559,9 @@
         "strict"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "argos",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Monitoring",
@@ -550,7 +572,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "bugsnag",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Monitoring",
@@ -574,7 +598,9 @@
         "limits"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "healthchecksio",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Monitoring",
@@ -585,7 +611,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "hund",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Monitoring",
@@ -715,7 +743,9 @@
         "limits"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "coverityscan",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Code Quality & Security",
@@ -738,7 +768,9 @@
       "description": "Static analysis and autofix, free for unlimited open source repositories.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "deepsource",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Code Quality & Security",
@@ -760,7 +792,9 @@
         "limits"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "semgrep",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Code Quality & Security",
@@ -769,7 +803,9 @@
       "description": "Detects leaked secrets in your repositories, free for public repositories.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "gitguardian",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Localization",
@@ -804,7 +840,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "localizely",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Localization",
@@ -815,7 +853,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "poeditor",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Localization",
@@ -839,7 +879,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "translationio",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Localization",
@@ -861,7 +903,9 @@
       "description": "Open source localization platform with in-context translation. The cloud version is free for open source.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "tolgee",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Profiling",
@@ -873,7 +917,9 @@
         "strict"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "blackfire",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Profiling",
@@ -884,7 +930,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "yourkit",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Email",
@@ -909,7 +957,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "helpmonks",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Email",
@@ -920,7 +970,9 @@
         "limits"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "emailoctopus",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Email",
@@ -978,7 +1030,9 @@
       "description": "Full-featured IDE, free for open source and individual developers.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "visualstudiocommunity",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "IDEs & Tools",
@@ -1035,7 +1089,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "acunote",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Project Management",
@@ -1057,7 +1113,9 @@
       "description": "Agile project management, free for public projects.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "taiga",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Project Management",
@@ -1068,7 +1126,9 @@
         "limits"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "teamwork",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Project Management",
@@ -1093,7 +1153,9 @@
         "strict"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "youtrack",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Project Management",
@@ -1102,7 +1164,9 @@
       "description": "Project management inside GitHub, free for public repositories.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "zenhub",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Project Management",
@@ -1126,7 +1190,9 @@
         "request"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "convas",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Chat & Support",
@@ -1218,7 +1284,9 @@
       "description": "Design tool with a free plan.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "canva",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Design & Media",
@@ -1227,7 +1295,9 @@
       "description": "Free stock video, music and sound effects, no attribution required.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "mixkit",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Design & Media",
@@ -1236,7 +1306,9 @@
       "description": "Public domain clipart.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "openclipart",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Design & Media",
@@ -1256,7 +1328,9 @@
       "description": "Helps you pair free, open source Google Fonts.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "fontpair",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Design & Media",
@@ -1298,7 +1372,9 @@
       "description": "Companies fund their dependencies automatically. Maintainers sign in to receive donations.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "thanksdev",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Utilities & Services",
@@ -1359,7 +1435,9 @@
       "description": "Manage parallel versions of JVM SDKs.",
       "tags": [],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "sdkman",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Utilities & Services",

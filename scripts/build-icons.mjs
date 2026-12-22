@@ -31,11 +31,6 @@ const MANUAL = {
   'Scrutinizer': 'scrutinizerci',
 };
 
-// Brands Simple Icons doesn't carry, with a hand-added file in assets/icons/.
-const CUSTOM = {
-  'Loops': { icon: 'loops', iconBg: '#FFFFFF' },
-};
-
 // Titles that match a different brand with the same name.
 const EXCLUDE = new Set(['Argos']); // Simple Icons' Argos is the UK retailer, not Argos CI
 
@@ -61,20 +56,19 @@ const used = new Set();
 let hits = 0;
 
 for (const s of data.services) {
-  delete s.icon;
-  delete s.iconBg;
-  if (EXCLUDE.has(s.name)) continue;
-  if (CUSTOM[s.name]) {
-    Object.assign(s, CUSTOM[s.name]);
-    used.add(`${s.icon}.svg`);
+  // Icons Simple Icons doesn't carry are added by hand to assets/icons/; keep them.
+  const { icon: ownIcon, iconBg: ownBg } = s;
+  const keepOwn = () => {
+    if (!ownIcon || !existsSync(join(outDir, `${ownIcon}.svg`))) return;
+    used.add(`${ownIcon}.svg`);
     hits++;
-    continue;
-  }
-  const icon = MANUAL[s.name] ? bySlug.get(MANUAL[s.name]) : byTitle.get(norm(s.name));
-  if (!icon) continue;
+  };
+  const icon = EXCLUDE.has(s.name) ? undefined
+    : MANUAL[s.name] ? bySlug.get(MANUAL[s.name]) : byTitle.get(norm(s.name));
+  if (!icon) { keepOwn(); continue; }
   const slug = icon.slug || norm(icon.title);
   const svgPath = join(pkg, 'icons', `${slug}.svg`);
-  if (!existsSync(svgPath)) continue;
+  if (!existsSync(svgPath)) { keepOwn(); continue; }
 
   const glyph = luminance(icon.hex) > 0.45 ? '#1d1d1f' : '#ffffff';
   const svg = readFileSync(svgPath, 'utf8').replace('<svg ', `<svg fill="${glyph}" `);
