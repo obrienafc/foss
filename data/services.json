@@ -896,7 +896,9 @@
         "limits"
       ],
       "status": "active",
-      "note": ""
+      "note": "",
+      "icon": "loops",
+      "iconBg": "#FFFFFF"
     },
     {
       "category": "Email",

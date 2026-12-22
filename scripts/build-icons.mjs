@@ -31,6 +31,11 @@ const MANUAL = {
   'Scrutinizer': 'scrutinizerci',
 };
 
+// Brands Simple Icons doesn't carry, with a hand-added file in assets/icons/.
+const CUSTOM = {
+  'Loops': { icon: 'loops', iconBg: '#FFFFFF' },
+};
+
 // Titles that match a different brand with the same name.
 const EXCLUDE = new Set(['Argos']); // Simple Icons' Argos is the UK retailer, not Argos CI
 
@@ -59,6 +64,12 @@ for (const s of data.services) {
   delete s.icon;
   delete s.iconBg;
   if (EXCLUDE.has(s.name)) continue;
+  if (CUSTOM[s.name]) {
+    Object.assign(s, CUSTOM[s.name]);
+    used.add(`${s.icon}.svg`);
+    hits++;
+    continue;
+  }
   const icon = MANUAL[s.name] ? bySlug.get(MANUAL[s.name]) : byTitle.get(norm(s.name));
   if (!icon) continue;
   const slug = icon.slug || norm(icon.title);
