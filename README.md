@@ -190,6 +190,7 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 
 - [Chatwoot](https://www.chatwoot.com/pricing/) - Open source customer engagement suite, an alternative to Intercom and Zendesk. - request needed
 - [Zulip](https://zulip.com/for/open-source/) - Threaded team chat. Free Cloud Standard for open source projects. - request needed
+- [Parlello](https://parlello.com/open-source) - Live chat, shared inbox and help centre. Starter plan free for volunteer, community and non-profit projects: 5 teammates and 1,000 conversations a month. - request needed - has limits
 
 ## SSL & CDN
 

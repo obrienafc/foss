@@ -1366,6 +1366,20 @@
       "iconBg": "#6492FE"
     },
     {
+      "category": "Chat & Support",
+      "name": "Parlello",
+      "url": "https://parlello.com/open-source",
+      "description": "Live chat, shared inbox and help centre. Starter plan free for volunteer, community and non-profit projects: 5 teammates and 1,000 conversations a month.",
+      "tags": [
+        "request",
+        "limits"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "parlello",
+      "iconBg": "#FFFFFF"
+    },
+    {
       "category": "SSL & CDN",
       "name": "Cloudflare",
       "url": "https://www.cloudflare.com/lp/project-alexandria/",
