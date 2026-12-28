@@ -100,6 +100,7 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 - [Blacksmith](https://www.blacksmith.sh/pricing) - Faster GitHub Actions runners, with a programme for actively maintained open source projects. - request needed
 - [Namespace](https://namespace.so/pricing) - CI runners and remote builds, with an open source programme. - request needed
 - [RunsOn](https://runs-on.com/pricing/) - Self-hosted GitHub Actions runners on AWS. Free licence for open source with a link back; AWS costs still apply. - request needed - has limits
+- [Zipline](https://zipline.fast/pricing) - Linux runners for GitHub Actions, with 12,000 free vCPU-minutes every month. - has limits
 
 ## Browser & Visual Testing
 

@@ -551,6 +551,19 @@
       "iconBg": "#FFFFFF"
     },
     {
+      "category": "Continuous Integration",
+      "name": "Zipline",
+      "url": "https://zipline.fast/pricing",
+      "description": "Linux runners for GitHub Actions, with 12,000 free vCPU-minutes every month.",
+      "tags": [
+        "limits"
+      ],
+      "status": "active",
+      "note": "",
+      "icon": "zipline",
+      "iconBg": "#0A0A0C"
+    },
+    {
       "category": "Browser & Visual Testing",
       "name": "BrowserStack",
       "url": "https://www.browserstack.com/open-source",
