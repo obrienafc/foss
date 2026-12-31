@@ -111,6 +111,7 @@ Last reviewed: 2026-09-27. Offers change often, so always check the provider's o
 
 ## Monitoring
 
+- [12happy](https://www.12hpy.com/open-source) - Uptime monitoring and status pages. Eligible open source projects get the Pro plan at no cost for 12 months, renewed while the project is active: 20 monitors and up to 3 status pages, without SMS alerts or visual monitors. - request needed - has limits
 - [BugSnag](https://www.bugsnag.com/product/open-source/) - Cross-platform error monitoring, free for open source and non-profits. Rebranded by SmartBear as Insight Hub in 2025. - request needed
 - [Datadog](https://www.datadoghq.com/partner/open-source/) - Monitoring and observability for open source projects. - request needed
 - [Healthchecks.io](https://healthchecks.io/) - Cron job monitoring with a free hobbyist plan. - has limits

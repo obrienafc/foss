@@ -618,6 +618,18 @@
     },
     {
       "category": "Monitoring",
+      "name": "12happy",
+      "url": "https://www.12hpy.com/open-source",
+      "description": "Uptime monitoring and status pages. Eligible open source projects get the Pro plan at no cost for 12 months, renewed while the project is active: 20 monitors and up to 3 status pages, without SMS alerts or visual monitors.",
+      "tags": [
+        "request",
+        "limits"
+      ],
+      "status": "active",
+      "note": ""
+    },
+    {
+      "category": "Monitoring",
       "name": "BugSnag",
       "url": "https://www.bugsnag.com/product/open-source/",
       "description": "Cross-platform error monitoring, free for open source and non-profits. Rebranded by SmartBear as Insight Hub in 2025.",
